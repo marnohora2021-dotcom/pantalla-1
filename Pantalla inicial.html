@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantalla iPhone - Cargando</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #222; /* Fondo fuera del iPhone */
+      font-family: Arial, sans-serif;
+    }
+
+    /* Marco del iPhone plateado */
+    .iphone {
+      width: 390px;   /* ancho iPhone 13 */
+      height: 844px;  /* alto iPhone 13 */
+      background-color: #000; /* Pantalla interna */
+      border: 12px solid #c0c0c0; /* Borde plateado */
+      border-radius: 50px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.7);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Notch superior */
+    .notch {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 180px;
+      height: 30px;
+      background-color: #000;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    .logo {
+      width: 200px;
+      height: auto;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 0 0 40px;
+      color: white;
+    }
+
+    p {
+      font-size: 14px;
+      font-style: italic;
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    .progress-bar {
+      width: 150px;
+      height: 10px;
+      border-radius: 20px;
+      background-color: #fff;
+      overflow: hidden;
+    }
+
+    .progress {
+      width: 30%;
+      height: 100%;
+      background-color: #00ff00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="iphone">
+    <div class="notch"></div>
+
+    <!-- Logo -->
+    <img src="logo.png" alt="Logo" class="logo">
+
+    <!-- Título -->
+    <h1>Diagno Health</h1>
+
+    <!-- Texto de carga -->
+    <p>“Cargando tu bienestar...”</p>
+
+    <!-- Barra de carga -->
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+  </div>
+
+</body>
+</html>
